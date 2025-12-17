@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="description" content="周辺のガソリンスタンドを検索し、最安値を見つけるアプリ。リアルタイム価格情報とユーザー投稿で賢く給油。">
+    <meta name="keywords" content="ガソリンスタンド,ガソリン価格,給油,最安値,燃料,ガソリン検索">
+    <meta name="author" content="宗雲朝飛">
+    <title>ガソリンスタンド検索 - 周辺の最安値を見つけよう</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ハンバーガーメニュー -->
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">⛽</span>
+                <span class="logo-text">ガソリン検索</span>
+            </a>
+
+            <button class="hamburger" id="hamburger" aria-label="メニューを開く">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#features" class="nav-link">機能</a></li>
+                    <li><a href="#how-to-use" class="nav-link">使い方</a></li>
+                    <li><a href="#pricing" class="nav-link">価格投稿</a></li>
+                    <li><a href="#download" class="nav-link">ダウンロード</a></li>
+                    <li><a href="contact.html" class="nav-link">お問い合わせ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- オーバーレイ -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- ヒーローセクション -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                周辺のガソリンスタンドを<br>
+                <span class="highlight">最安値</span>で見つけよう
+            </h1>
+            <p class="hero-subtitle">
+                リアルタイムの価格情報とユーザー投稿で、<br>
+                いつでもお得に給油できます
+            </p>
+            <div class="hero-buttons">
+                <a href="#download" class="btn btn-primary">
+                    <span class="btn-icon">📱</span>
+                    アプリをダウンロード
+                </a>
+                <a href="#features" class="btn btn-secondary">
+                    詳しく見る
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">47</span>
+                    <span class="stat-label">都道府県対応</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">10,000+</span>
+                    <span class="stat-label">スタンド掲載</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">24h</span>
+                    <span class="stat-label">価格更新</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="phone-mockup">
+                <div class="phone-screen">
+                    <div class="app-preview">
+                        <div class="preview-header">
+                            <span>周辺のスタンド</span>
+                        </div>
+                        <div class="preview-card">
+                            <div class="preview-station">
+                                <span class="station-brand eneos">ENEOS</span>
+                                <span class="station-name">湯沢北SS</span>
+                            </div>
+                            <div class="preview-prices">
+                                <div class="price-item">
+                                    <span class="fuel-type">レギュラー</span>
+                                    <span class="fuel-price">152円</span>
+                                </div>
+                                <div class="price-item">
+                                    <span class="fuel-type">ハイオク</span>
+                                    <span class="fuel-price">163円</span>
+                                </div>
+                            </div>
+                            <div class="preview-distance">962m</div>
+                        </div>
+                        <div class="preview-card">
+                            <div class="preview-station">
+                                <span class="station-brand shell">昭和シェル</span>
+                                <span class="station-name">中央通りSS</span>
+                            </div>
+                            <div class="preview-prices">
+                                <div class="price-item">
+                                    <span class="fuel-type">レギュラー</span>
+                                    <span class="fuel-price">155円</span>
+                                </div>
+                            </div>
+                            <div class="preview-distance">1.2km</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 機能セクション -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">主な機能</h2>
+            <p class="section-subtitle">シンプルで使いやすい、でも高機能</p>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📍</div>
+                    <h3 class="feature-title">周辺検索</h3>
+                    <p class="feature-desc">現在地から近いガソリンスタンドを自動で検索。距離順・価格順で並び替え可能です。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3 class="feature-title">価格比較</h3>
+                    <p class="feature-desc">レギュラー・ハイオク・軽油の価格を一覧表示。最安値のスタンドが一目でわかります。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📝</div>
+                    <h3 class="feature-title">価格投稿</h3>
+                    <p class="feature-desc">実際の価格を投稿して共有。みんなで作る最新の価格データベース。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🗺️</div>
+                    <h3 class="feature-title">地図表示</h3>
+                    <p class="feature-desc">マップ上でスタンドの位置を確認。タップでナビゲーションアプリを起動できます。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">⏰</div>
+                    <h3 class="feature-title">営業時間</h3>
+                    <p class="feature-desc">24時間営業や現在営業中のスタンドを絞り込み検索できます。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">❤️</div>
+                    <h3 class="feature-title">お気に入り</h3>
+                    <p class="feature-desc">よく使うスタンドをお気に入り登録。すぐにアクセスできます。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 使い方セクション -->
+    <section class="how-to-use" id="how-to-use">
+        <div class="container">
+            <h2 class="section-title">使い方</h2>
+            <p class="section-subtitle">3ステップで簡単に最安値を見つけられます</p>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>アプリを起動</h3>
+                        <p>位置情報を許可すると、自動的に周辺のガソリンスタンドを検索します。</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>価格を比較</h3>
+                        <p>リストやマップで価格を確認。フィルターで条件を絞り込めます。</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>ナビで向かう</h3>
+                        <p>スタンドをタップして詳細を確認。ナビボタンで道案内を開始。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 価格投稿セクション -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <h2 class="section-title">価格投稿で貢献</h2>
+            <p class="section-subtitle">あなたの投稿が、みんなの節約につながります</p>
+
+            <div class="contribution-info">
+                <div class="contribution-card">
+                    <div class="contribution-icon">📸</div>
+                    <h3>写真で簡単投稿</h3>
+                    <p>価格ボードの写真を撮影して投稿。手入力も可能です。</p>
+                </div>
+
+                <div class="contribution-card">
+                    <div class="contribution-icon">✅</div>
+                    <h3>検証システム</h3>
+                    <p>他のユーザーが価格を確認。信頼性の高い情報を提供します。</p>
+                </div>
+
+                <div class="contribution-card">
+                    <div class="contribution-icon">🏆</div>
+                    <h3>ポイント獲得</h3>
+                    <p>投稿するとポイントが貯まります。信頼度レベルもアップ。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ダウンロードセクション -->
+    <section class="download" id="download">
+        <div class="container">
+            <h2 class="section-title">アプリをダウンロード</h2>
+            <p class="section-subtitle">無料でご利用いただけます</p>
+
+            <div class="download-buttons">
+                <a href="#" class="download-btn app-store">
+                    <div class="download-btn-content">
+                        <span class="download-icon">🍎</span>
+                        <div class="download-text">
+                            <span class="download-small">Download on the</span>
+                            <span class="download-large">App Store</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <p class="download-note">※ iOS 15.0以降対応 | iPhone・iPad対応</p>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">⛽</span>
+                    <span class="logo-text">ガソリン検索</span>
+                    <p class="footer-desc">周辺の最安値ガソリンスタンドを簡単検索</p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>サービス</h4>
+                        <ul>
+                            <li><a href="#features">機能紹介</a></li>
+                            <li><a href="#how-to-use">使い方</a></li>
+                            <li><a href="#download">ダウンロード</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>サポート</h4>
+                        <ul>
+                            <li><a href="contact.html">お問い合わせ</a></li>
+                            <li><a href="privacy.html">プライバシーポリシー</a></li>
+                            <li><a href="terms.html">利用規約</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2024 宗雲朝飛. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

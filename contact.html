@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="description" content="ガソリンスタンド検索アプリへのお問い合わせ。ご質問・ご要望をお待ちしております。">
+    <meta name="author" content="宗雲朝飛">
+    <title>お問い合わせ - ガソリンスタンド検索</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ハンバーガーメニュー -->
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">⛽</span>
+                <span class="logo-text">ガソリン検索</span>
+            </a>
+
+            <button class="hamburger" id="hamburger" aria-label="メニューを開く">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html#features" class="nav-link">機能</a></li>
+                    <li><a href="index.html#how-to-use" class="nav-link">使い方</a></li>
+                    <li><a href="index.html#pricing" class="nav-link">価格投稿</a></li>
+                    <li><a href="index.html#download" class="nav-link">ダウンロード</a></li>
+                    <li><a href="contact.html" class="nav-link active">お問い合わせ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- オーバーレイ -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- メインコンテンツ -->
+    <main class="contact-page">
+        <div class="container">
+            <div class="contact-header">
+                <h1 class="page-title">お問い合わせ</h1>
+                <p class="page-subtitle">ご質問・ご要望・不具合報告など、お気軽にお問い合わせください</p>
+            </div>
+
+            <div class="contact-content">
+                <!-- 連絡先情報 -->
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">📧</div>
+                        <h3>メールでのお問い合わせ</h3>
+                        <p>下記メールアドレスまでお問い合わせください。<br>通常2〜3営業日以内にご返信いたします。</p>
+                        <a href="mailto:adpm569@gmail.com" class="email-link">
+                            adpm569@gmail.com
+                        </a>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">👤</div>
+                        <h3>開発者情報</h3>
+                        <div class="developer-info">
+                            <p class="developer-name">宗雲朝飛</p>
+                            <p class="developer-role">アプリ開発者</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">💡</div>
+                        <h3>よくあるお問い合わせ</h3>
+                        <ul class="faq-list">
+                            <li>アプリの使い方について</li>
+                            <li>価格情報の更新について</li>
+                            <li>新機能のリクエスト</li>
+                            <li>不具合・エラーの報告</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- お問い合わせフォーム -->
+                <div class="contact-form-wrapper">
+                    <h2 class="form-title">お問い合わせフォーム</h2>
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">お名前 <span class="required">*</span></label>
+                            <input type="text" id="name" name="name" placeholder="例: 山田太郎" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">メールアドレス <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="例: example@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="category">お問い合わせ種別</label>
+                            <select id="category" name="category">
+                                <option value="">選択してください</option>
+                                <option value="question">ご質問</option>
+                                <option value="request">機能リクエスト</option>
+                                <option value="bug">不具合報告</option>
+                                <option value="price">価格情報について</option>
+                                <option value="other">その他</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">お問い合わせ内容 <span class="required">*</span></label>
+                            <textarea id="message" name="message" rows="6" placeholder="お問い合わせ内容をご記入ください" required></textarea>
+                        </div>
+
+                        <div class="form-note">
+                            <p>※ <span class="required">*</span> は必須項目です</p>
+                            <p>※ お問い合わせ内容によっては、返信までにお時間をいただく場合がございます</p>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <span class="btn-icon">📨</span>
+                            送信する
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">⛽</span>
+                    <span class="logo-text">ガソリン検索</span>
+                    <p class="footer-desc">周辺の最安値ガソリンスタンドを簡単検索</p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>サービス</h4>
+                        <ul>
+                            <li><a href="index.html#features">機能紹介</a></li>
+                            <li><a href="index.html#how-to-use">使い方</a></li>
+                            <li><a href="index.html#download">ダウンロード</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>サポート</h4>
+                        <ul>
+                            <li><a href="contact.html">お問い合わせ</a></li>
+                            <li><a href="privacy.html">プライバシーポリシー</a></li>
+                            <li><a href="terms.html">利用規約</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2024 宗雲朝飛. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
